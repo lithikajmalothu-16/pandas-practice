@@ -1,0 +1,558 @@
+date,region,energy_source,consumption_mwh,price_per_mwh,temperature_c
+2025-04-29,West,Nuclear,1985.66,67.62,12.9
+2025-01-10,Southwest,Solar,4988.82,43.01,
+2025-04-20,Southwest,Solar,2858.2,41.94,38.3
+2025-04-28,Southwest,Coal,4638.65,71.7,32.9
+2025-02-07,Southwest,Battery Storage,4570.17,76.44,27.7
+2025-04-24,Southwest,Nuclear,339.35,29.89,7.4
+2025-06-16,Southeast,Solar,4100.12,70.82,34.6
+2025-04-05,West,Wind,3640.03,66.1,34.3
+2025-02-03,Southeast,Solar,4349.57,38.48,38.3
+2025-06-19,Midwest,Solar,3489.67,70.91,15.2
+2025-01-18,Midwest,Battery Storage,1825.3,41.69,8.3
+2025-01-30,Northeast,Wind,3177.59,62.09,8.2
+2025-05-02,Midwest,Coal,719.07,116.13,19.7
+2025-03-13,Midwest,Wind,2961.91,119.93,20.0
+unknown,Southwest,Battery Storage,2729.97,31.19,19.9
+2025-04-26,Southeast,Natural Gas,3666.72,63.85,-2.3
+2025-04-21,Southwest,Wind,4505.11,52.11,5.7
+2025-03-20,Southeast,Nuclear,3689.3,44.55,6.4
+2025-01-01,Midwest,Coal,957.85,46.95,18.6
+2025-06-04,Northeast,Coal,1606.03,64.47,32.0
+2025-02-02,West,Battery Storage,328.7,27.48,0.3
+2025-01-24,Northeast,Coal,2851.88,31.66,0.4
+2025-06-30,Southeast,Battery Storage,93.87,119.77,25.5
+2025-05-23,West,Solar,2204.14,113.42,26.8
+2025-04-09,Northeast,Nuclear,1815.82,71.02,30.2
+2025-02-18,West,Natural Gas,1037.56,92.31,18.8
+2025-04-09,West,Coal,4327.87,73.6,19.3
+2025-03-22,Southwest,Nuclear,3682.85,69.73,34.1
+2025-02-25,Southwest,Wind,3867.67,54.32,-1.9
+2025-05-09,Southeast,Nuclear,2567.47,,15.8
+2025-06-19,Midwest,Solar,3489.67,70.91,15.2
+2025-05-01,Southeast,Battery Storage,4496.4,102.08,9.3
+2025-01-17,Southwest,Battery Storage,4578.58,53.87,-4.3
+2025-03-25,West,Solar,555.86,104.69,18.7
+2025-03-15,West,Solar,2715.09,84.47,
+2025-03-25,Southwest,Coal,3760.78,28.66,29.1
+2025-06-06,West,Battery Storage,4285.9,38.85,32.7
+2025-05-06,West,Nuclear,2466.79,,9.6
+2025-01-16,Northeast,Coal,170.36,82.77,3.0
+2025-02-21,Southeast,Solar,4502.89,55.31,
+2025-04-12,Southeast,Coal,609.89,98.53,36.3
+2025-03-23,Midwest,Wind,4108.74,39.01,35.9
+2025-03-05,Southwest,Coal,1712.54,101.64,11.3
+2025-02-20,West,Nuclear,741.87,98.5,4.1
+2025-02-13,Southeast,Solar,3454.53,68.72,2.1
+2025-01-14,Southwest,Natural Gas,984.1,44.28,26.5
+2025-02-17,Southeast,Battery Storage,895.89,85.21,36.8
+2025-06-05,Midwest,Wind,3088.2,60.73,21.0
+2025-06-29,Midwest,Battery Storage,3454.22,,26.2
+2025-05-21,Southeast,Solar,488.57,38.16,21.9
+2025-03-19,West,Wind,2648.91,42.32,18.2
+2025-06-17,Southwest,Nuclear,1327.96,85.83,8.4
+2025-01-08,West,Wind,3140.55,46.04,-0.3
+2025-03-31,Northeast,Solar,1248.12,118.6,1.4
+2025-04-07,Southeast,Coal,2985.11,32.17,12.6
+2025-01-27,Southwest,Natural Gas,4393.49,92.18,31.2
+2025-02-17,Midwest,Coal,4848.88,105.88,31.8
+2025-02-02,West,Natural Gas,3896.88,73.63,14.1
+unknown,Northeast,Coal,4197.24,39.21,32.4
+2025-04-10,Southwest,Wind,4827.34,15.52,37.8
+2025-01-05,Southwest,Wind,4828.01,78.74,7.4
+2025-04-10,Southwest,Solar,654.44,62.48,37.0
+2025-02-20,Southwest,Natural Gas,4694.79,34.03,-2.0
+2025-04-01,Midwest,Wind,4116.13,19.32,25.2
+2025-06-14,Northeast,Battery Storage,3073.36,44.47,4.3
+2025-01-11,Midwest,Nuclear,2472.79,118.49,5.9
+2025-05-10,West,Solar,1512.45,95.77,23.1
+2025-05-27,Midwest,Nuclear,3288.16,35.8,20.4
+2025-04-17,Southeast,Natural Gas,2734.7,114.91,33.1
+2025-01-08,Midwest,Coal,1813.67,110.22,7.2
+2025-06-18,West,Solar,401.49,23.42,11.0
+2025-04-01,Northeast,Nuclear,3547.05,,37.1
+2025-01-17,Southwest,Solar,2786.19,75.09,39.1
+2025-01-22,Midwest,Coal,3587.25,19.31,12.9
+2025-04-02,Northeast,Natural Gas,4479.34,72.5,31.8
+2025-03-10,Southeast,Natural Gas,497.17,95.95,
+2025-03-21,Southwest,Natural Gas,4132.17,51.52,25.5
+2025-05-23,Northeast,Battery Storage,1166.43,54.58,15.8
+2025-06-14,Midwest,Solar,246.84,78.43,35.8
+2025-05-31,Southwest,Nuclear,1596.13,82.48,3.8
+2025-04-26,Midwest,Natural Gas,992.11,20.5,12.0
+2025-01-13,West,Coal,1341.1,119.61,38.4
+2025-04-30,Northeast,Coal,4102.74,48.87,-4.0
+2025-03-21,Southwest,Coal,426.85,104.38,17.3
+2025-03-15,Southeast,Nuclear,3098.52,,-3.9
+2025-05-07,Midwest,Nuclear,709.07,25.73,24.6
+2025-03-27,Northeast,Natural Gas,2076.2,108.88,5.3
+2025-03-12,Southeast,Solar,966.41,71.9,34.3
+2025-02-06,Southwest,Nuclear,4559.09,,37.7
+unknown,Southwest,Battery Storage,4277.97,20.2,32.5
+2025-01-15,West,Solar,2494.77,33.78,11.5
+2025-05-25,West,Natural Gas,1414.28,97.65,38.9
+2025-01-18,Midwest,Solar,4250.92,29.35,26.9
+2025-01-24,Southwest,Battery Storage,504.41,24.89,9.0
+2025-03-30,Southwest,Nuclear,2971.81,60.49,39.3
+2025-06-20,West,Natural Gas,434.19,71.97,33.8
+2025-01-30,Southeast,Coal,3378.97,94.0,30.6
+2025-01-13,Southeast,Natural Gas,1738.28,26.91,36.6
+2025-03-20,Northeast,Solar,4268.36,18.72,9.8
+2025-05-22,Southwest,Battery Storage,2614.49,46.37,37.3
+2025-05-31,Southeast,Natural Gas,1933.08,96.44,38.4
+2025-06-07,Midwest,Natural Gas,4540.62,85.43,20.2
+2025-03-05,Northeast,Coal,3232.48,88.91,36.0
+2025-03-01,Southwest,Solar,931.28,115.91,1.7
+2025-02-09,Northeast,Solar,2970.28,65.4,13.9
+2025-01-07,Southwest,Natural Gas,1055.15,114.0,21.9
+2025-06-09,West,Battery Storage,1131.29,27.63,
+2025-03-06,West,Coal,3139.54,57.99,19.8
+2025-04-16,Southeast,Solar,1225.84,54.19,5.2
+2025-02-22,Southwest,Battery Storage,3774.4,89.23,
+2025-04-13,Midwest,Battery Storage,3306.33,119.94,-2.8
+2025-01-19,West,Wind,515.21,75.72,-3.4
+2025-06-15,West,Coal,1460.29,63.6,14.7
+2025-04-02,Midwest,Natural Gas,251.73,32.22,14.7
+2025-05-11,Southwest,Coal,1499.47,117.9,22.1
+2025-05-10,Midwest,Wind,101.62,41.82,6.7
+2025-03-22,West,Solar,828.84,31.84,10.0
+2025-04-27,West,Coal,2400.69,,0.4
+2025-06-13,Southwest,Natural Gas,1225.3,68.8,-0.3
+2025-02-08,Midwest,Coal,1379.93,17.33,17.4
+2025-06-12,West,Battery Storage,2201.25,96.26,22.1
+2025-05-08,Midwest,Coal,3916.79,101.64,17.3
+2025-03-28,Northeast,Solar,3275.75,53.7,33.9
+2025-06-25,West,Nuclear,2248.02,80.75,17.0
+2025-02-16,Midwest,Solar,2844.07,54.77,10.2
+2025-01-04,West,Battery Storage,205.0,103.44,15.2
+2025-05-23,Midwest,Coal,296.72,109.91,35.9
+2025-02-15,Midwest,Battery Storage,642.82,108.51,21.7
+2025-02-26,Southwest,Nuclear,869.33,34.56,32.7
+2025-05-29,Southeast,Battery Storage,2766.75,79.35,5.2
+2025-04-28,West,Solar,1175.42,50.88,12.1
+2025-03-04,Northeast,Solar,2805.77,90.69,31.2
+2025-05-24,West,Battery Storage,333.54,38.65,0.9
+2025-04-11,Midwest,Wind,3677.85,32.05,3.5
+2025-03-01,Southwest,Solar,931.28,115.91,1.7
+2025-01-10,West,Battery Storage,213.6,51.23,23.5
+2025-04-03,Midwest,Natural Gas,4880.53,50.37,3.2
+2025-06-27,Midwest,Coal,4849.56,114.66,18.1
+2025-01-07,Northeast,Solar,3567.78,26.64,14.8
+2025-02-07,Northeast,Solar,4199.73,64.21,13.7
+2025-01-01,West,Nuclear,958.0,96.87,21.9
+2025-06-22,Northeast,Battery Storage,3000.14,25.63,33.1
+2025-03-29,West,Nuclear,4563.59,116.59,3.3
+2025-03-14,Northeast,Coal,646.81,23.08,26.3
+2025-04-30,Midwest,Nuclear,1934.09,107.19,34.1
+2025-06-01,Southeast,Coal,3711.67,48.57,39.5
+2025-01-01,Northeast,Battery Storage,329.24,90.81,37.2
+2025-06-28,Midwest,Coal,1464.63,36.34,29.3
+2025-01-19,Southwest,Coal,2581.14,67.66,30.9
+2025-05-26,Northeast,Coal,683.54,,12.7
+2025-05-04,West,Solar,2571.64,119.65,31.6
+2025-06-18,Southeast,Coal,1876.81,,13.9
+2025-05-30,Midwest,Coal,3871.46,17.85,-2.1
+2025-01-25,Southwest,Coal,274.25,54.33,23.2
+2025-06-23,Southeast,Solar,486.6,78.72,1.8
+2025-06-14,Southeast,Solar,1381.35,57.73,35.1
+2025-04-19,West,Battery Storage,1571.09,99.32,19.3
+2025-01-27,Northeast,Solar,3295.83,55.47,25.7
+2025-04-06,Southwest,Coal,1950.04,63.91,32.6
+2025-01-08,Northeast,Battery Storage,52.58,52.02,8.7
+2025-05-26,Southeast,Natural Gas,1769.35,109.48,-4.0
+2025-03-16,Southwest,Coal,3156.15,106.74,39.3
+2025-05-18,Southwest,Battery Storage,2092.48,88.04,-4.9
+2025-02-26,Southeast,Battery Storage,2618.25,77.08,13.0
+2025-04-30,Northeast,Wind,1156.89,115.52,20.8
+2025-02-06,Southeast,Solar,1582.16,100.45,25.8
+2025-02-17,Northeast,Wind,1435.9,95.8,3.4
+2025-01-05,Southwest,Nuclear,419.03,118.62,29.8
+2025-02-27,Southwest,Solar,1067.62,97.72,22.2
+2025-02-07,Southeast,Nuclear,329.06,105.8,31.6
+2025-02-23,West,Nuclear,2722.31,66.07,13.4
+2025-06-01,Northeast,Nuclear,2229.6,79.61,-1.2
+2025-06-26,Southwest,Solar,3686.16,46.55,9.7
+2025-01-19,Southeast,Battery Storage,3989.17,,10.2
+2025-06-17,Southwest,Solar,3038.79,87.09,0.2
+2025-02-23,Southeast,Battery Storage,4115.22,26.62,33.1
+2025-02-02,Midwest,Natural Gas,600.43,66.73,-4.5
+2025-03-13,Midwest,Battery Storage,646.59,91.76,3.7
+2025-02-24,Midwest,Battery Storage,3094.0,,1.3
+2025-03-23,Midwest,Coal,2803.1,94.45,
+2025-01-14,Southwest,Natural Gas,984.1,44.28,26.5
+2025-03-04,Northeast,Coal,4724.83,29.81,13.3
+2025-05-04,West,Coal,910.08,83.85,33.2
+2025-06-17,Southwest,Solar,1979.87,91.64,34.7
+2025-02-26,Southeast,Battery Storage,2618.25,77.08,13.0
+2025-01-26,Southwest,Nuclear,1112.22,54.61,-3.2
+2025-04-06,Southeast,Natural Gas,3891.2,57.56,22.1
+2025-01-09,Northeast,Battery Storage,1132.88,73.6,13.2
+2025-06-02,Southwest,Nuclear,3639.67,48.92,39.9
+2025-05-25,Midwest,Solar,3894.72,21.86,16.9
+2025-02-18,West,Nuclear,2686.32,,10.1
+2025-03-24,Southwest,Nuclear,3954.59,33.24,29.7
+2025-04-25,West,Nuclear,2619.35,22.1,31.0
+2025-03-25,Northeast,Wind,55.1,,16.1
+2025-04-14,Northeast,Battery Storage,4511.81,107.18,9.3
+2025-05-20,Northeast,Battery Storage,3492.31,93.32,39.2
+2025-01-19,Southwest,Wind,4056.34,100.06,34.0
+2025-03-17,Southwest,Solar,1422.46,110.59,-3.0
+2025-01-20,West,Wind,4121.87,,0.7
+2025-05-31,West,Wind,515.48,52.45,29.1
+2025-02-06,Southwest,Nuclear,180.52,54.53,31.5
+2025-03-06,Midwest,Nuclear,1507.61,114.59,
+2025-01-28,Northeast,Coal,1891.49,96.52,10.3
+2025-03-19,Midwest,Battery Storage,4981.86,109.23,15.9
+2025-06-03,West,Solar,4123.64,37.02,12.1
+2025-03-30,Southeast,Nuclear,408.61,56.21,16.6
+2025-06-26,Southeast,Nuclear,2737.97,38.91,38.4
+2025-05-19,Northeast,Nuclear,2920.92,73.96,20.2
+2025-05-29,Midwest,Solar,2171.72,29.8,24.9
+2025-05-16,West,Natural Gas,2037.4,99.01,4.2
+2025-02-12,Southwest,Wind,1158.05,101.29,10.5
+2025-06-12,West,Solar,3700.95,70.15,-3.5
+2025-06-21,West,Coal,3457.6,54.33,2.5
+2025-02-01,West,Solar,4738.88,,28.9
+2025-06-07,West,Coal,1202.18,99.78,-2.3
+2025-06-25,Midwest,Nuclear,1013.39,21.05,10.4
+2025-02-28,Northeast,Natural Gas,1278.72,75.65,2.4
+2025-05-24,Southeast,Coal,3301.93,115.44,-1.9
+2025-06-28,Southwest,Battery Storage,2307.1,61.56,22.1
+2025-02-16,West,Wind,3057.4,40.66,17.4
+2025-06-24,Midwest,Nuclear,3821.41,102.53,14.8
+2025-04-24,Southwest,Wind,2051.38,59.96,27.3
+2025-02-04,West,Nuclear,1302.3,88.02,-1.6
+2025-03-14,Northeast,Nuclear,2397.36,105.51,33.0
+2025-05-17,Southwest,Solar,2793.42,15.55,29.2
+2025-03-04,Northeast,Nuclear,2995.49,50.62,20.6
+2025-06-19,West,Battery Storage,646.76,109.76,-2.0
+2025-02-16,Southwest,Solar,1224.27,25.69,
+2025-03-09,Southeast,Nuclear,918.09,111.01,13.8
+2025-04-07,Southwest,Solar,1273.79,106.43,15.0
+2025-05-05,Midwest,Wind,988.99,79.99,9.6
+2025-05-10,Southwest,Nuclear,3318.5,95.26,6.9
+2025-06-20,West,Coal,4001.98,101.35,33.6
+2025-01-27,Midwest,Natural Gas,1445.18,27.41,26.4
+2025-03-26,Northeast,Natural Gas,4346.87,116.14,-3.6
+2025-03-16,Southeast,Natural Gas,2363.19,46.19,33.4
+2025-04-17,West,Nuclear,4078.14,26.44,1.7
+2025-06-23,West,Nuclear,2396.33,61.63,39.8
+2025-01-29,Southeast,Battery Storage,4517.64,,32.2
+2025-04-29,Northeast,Solar,2791.32,47.08,12.9
+2025-06-18,Midwest,Nuclear,3409.42,53.0,21.7
+2025-04-15,Southeast,Coal,3068.67,74.16,12.1
+2025-04-03,Southwest,Natural Gas,850.28,17.19,24.4
+2025-04-25,Northeast,Solar,1650.69,38.8,11.0
+2025-01-17,West,Nuclear,1956.23,104.37,9.3
+2025-06-22,Midwest,Coal,2922.1,73.77,-0.3
+2025-02-25,Northeast,Nuclear,566.02,103.25,36.0
+2025-03-19,Southwest,Nuclear,2708.02,77.26,21.1
+2025-03-08,Southeast,Battery Storage,4157.22,36.67,-4.5
+2025-04-18,West,Nuclear,2421.96,35.43,
+2025-02-15,West,Wind,3956.4,67.34,-1.1
+2025-05-09,Southeast,Natural Gas,3312.23,99.22,-0.3
+2025-06-16,Midwest,Natural Gas,269.72,44.17,31.8
+2025-01-22,Northeast,Coal,3733.01,41.34,3.3
+2025-06-25,West,Nuclear,4833.77,73.56,10.6
+2025-05-13,Southeast,Coal,4598.69,41.49,29.0
+2025-03-12,Southwest,Coal,4046.78,116.02,30.6
+2025-06-11,Midwest,Nuclear,2631.16,21.68,32.4
+2025-04-19,Midwest,Coal,3602.3,56.99,39.0
+2025-01-05,West,Natural Gas,1034.27,89.69,30.6
+2025-02-22,Southeast,Battery Storage,1062.5,89.98,17.2
+2025-04-25,Midwest,Nuclear,443.13,23.99,35.2
+2025-01-13,West,Solar,3470.14,55.61,37.2
+2025-05-25,Northeast,Coal,3117.51,74.01,10.6
+2025-03-10,Northeast,Battery Storage,2406.45,84.69,37.2
+2025-05-03,Northeast,Nuclear,3914.77,,-2.4
+2025-01-24,West,Solar,2350.14,83.23,-2.8
+2025-04-18,Midwest,Coal,4779.84,16.91,3.8
+2025-02-05,Southeast,Solar,3493.96,62.73,
+2025-06-23,Northeast,Wind,2007.4,47.89,1.6
+2025-01-05,Northeast,Nuclear,4635.19,83.36,36.2
+2025-01-30,Southeast,Nuclear,4658.1,117.3,39.8
+2025-01-30,West,Solar,1630.6,114.76,37.8
+2025-03-10,Northeast,Natural Gas,1810.58,90.5,8.4
+2025-02-04,Southwest,Nuclear,1647.3,19.56,
+2025-03-20,Northeast,Solar,1986.29,43.66,16.5
+2025-04-11,Southwest,Solar,2921.56,41.69,18.5
+2025-03-22,Southwest,Solar,4653.95,26.11,26.5
+2025-02-21,West,Solar,4392.14,56.21,31.7
+2025-02-13,Southwest,Solar,1420.54,99.65,28.7
+2025-05-16,Midwest,Nuclear,3678.7,79.68,3.5
+2025-01-01,West,Nuclear,958.0,96.87,21.9
+2025-01-06,Southwest,Natural Gas,2976.92,43.85,20.3
+2025-05-12,Southeast,Solar,1911.16,72.76,12.5
+2025-05-18,Southwest,Coal,3624.25,108.05,21.7
+2025-04-06,Midwest,Coal,1895.6,68.82,13.6
+2025-03-31,West,Coal,1762.78,96.46,37.4
+2025-06-07,Southwest,Natural Gas,3827.62,57.87,29.2
+2025-04-22,Southeast,Wind,3844.95,30.72,14.1
+2025-05-18,Northeast,Battery Storage,4389.42,119.62,11.6
+2025-03-29,Southeast,Battery Storage,630.68,28.14,25.9
+2025-01-11,Southwest,Coal,4917.94,56.88,31.7
+2025-03-01,Northeast,Natural Gas,4008.92,51.69,16.1
+2025-03-03,Northeast,Coal,950.54,105.49,37.6
+2025-03-10,Southwest,Solar,1386.06,71.68,2.3
+2025-01-31,Southwest,Wind,2013.43,108.65,1.6
+2025-05-28,Southeast,Wind,3614.04,,-1.0
+2025-05-22,Midwest,Wind,868.21,88.53,21.4
+2025-02-10,Midwest,Wind,3201.39,73.26,-0.9
+2025-06-08,Northeast,Battery Storage,4558.31,94.17,31.2
+2025-01-26,West,Natural Gas,4111.11,83.41,4.3
+2025-01-20,Midwest,Battery Storage,1468.38,77.04,-3.6
+2025-03-23,Midwest,Coal,94.91,100.96,0.8
+2025-02-11,Midwest,Solar,1328.31,63.21,39.1
+unknown,Northeast,Solar,754.13,27.75,8.6
+2025-03-29,Southeast,Battery Storage,630.68,28.14,25.9
+2025-01-22,Midwest,Coal,3587.25,19.31,12.9
+2025-06-17,Midwest,Coal,4114.93,15.16,23.6
+2025-06-08,Northeast,Natural Gas,4885.16,26.63,14.0
+2025-05-29,West,Battery Storage,4041.7,,-2.7
+2025-01-08,West,Coal,1131.28,58.73,34.7
+unknown,Southeast,Solar,4053.97,23.02,7.6
+2025-06-01,West,Solar,215.25,53.19,28.0
+2025-05-09,Southeast,Natural Gas,3312.23,99.22,-0.3
+2025-02-11,Southwest,Wind,1677.32,81.51,5.8
+2025-06-11,Southwest,Battery Storage,3983.16,18.64,21.2
+2025-04-21,Southeast,Wind,1099.62,79.15,13.5
+2025-02-28,Southwest,Solar,1843.85,75.96,23.5
+2025-04-28,Southeast,Nuclear,4139.03,97.11,26.9
+2025-06-30,Southeast,Battery Storage,120.86,92.48,32.5
+2025-05-29,Southeast,Wind,532.93,105.51,15.7
+2025-03-15,Midwest,Wind,155.28,106.84,18.8
+2025-06-22,Southeast,Nuclear,4861.53,38.99,39.0
+2025-06-14,Northeast,Coal,2374.73,62.3,16.3
+2025-01-31,West,Solar,3819.48,79.91,-0.4
+2025-01-23,Southeast,Nuclear,3702.59,73.21,22.5
+2025-01-12,West,Natural Gas,1140.19,89.67,31.4
+2025-04-07,Southeast,Coal,1327.76,83.96,9.6
+2025-02-22,Northeast,Battery Storage,4702.17,80.91,10.1
+2025-01-04,Midwest,Battery Storage,4636.96,91.36,9.7
+2025-02-17,Southeast,Natural Gas,2646.33,58.09,39.2
+2025-05-21,Northeast,Natural Gas,3681.4,,2.8
+2025-02-12,Southeast,Natural Gas,737.19,82.29,3.2
+2025-04-23,Southeast,Natural Gas,4352.84,64.65,19.1
+2025-04-09,West,Wind,4934.13,27.91,5.4
+2025-01-03,West,Wind,3329.49,47.73,18.4
+2025-05-29,West,Battery Storage,4041.7,,-2.7
+2025-02-28,Northeast,Wind,4596.35,76.64,-3.5
+2025-03-18,Northeast,Battery Storage,3086.39,32.54,39.6
+2025-03-11,Southwest,Natural Gas,3011.52,63.27,
+2025-02-12,Southeast,Natural Gas,4377.87,69.1,38.8
+2025-02-16,West,Battery Storage,973.51,44.93,2.8
+2025-03-21,Northeast,Nuclear,291.48,70.92,38.3
+2025-01-03,Midwest,Wind,1557.84,25.26,25.8
+2025-04-08,Midwest,Coal,4152.97,,6.2
+unknown,Midwest,Natural Gas,3432.08,67.2,22.8
+2025-03-24,West,Natural Gas,873.57,,26.9
+2025-05-28,Southeast,Solar,4903.56,38.88,13.2
+unknown,Southwest,Natural Gas,4491.07,32.73,17.8
+2025-01-03,West,Coal,2501.13,18.61,35.9
+2025-02-20,Northeast,Nuclear,972.7,39.75,23.5
+2025-01-09,Northeast,Solar,2449.91,87.71,7.1
+2025-03-29,Northeast,Battery Storage,2675.25,16.88,30.9
+2025-04-13,Southeast,Solar,2064.19,106.43,30.2
+2025-01-21,Southwest,Coal,2086.2,88.45,1.2
+2025-05-08,Southwest,Natural Gas,573.18,118.77,14.9
+2025-03-24,Southeast,Battery Storage,3123.53,19.8,
+2025-05-06,West,Solar,593.19,72.54,15.4
+2025-02-19,Northeast,Battery Storage,578.16,104.33,28.6
+2025-01-16,Southwest,Natural Gas,4465.63,81.27,30.8
+2025-03-11,Southeast,Battery Storage,4778.42,31.24,23.0
+2025-04-04,Southwest,Wind,3726.4,59.68,10.6
+2025-01-01,Midwest,Natural Gas,544.88,,10.0
+2025-04-24,Southeast,Natural Gas,4956.72,28.48,-0.3
+2025-03-29,West,Solar,1042.6,66.62,-2.1
+2025-03-28,Northeast,Coal,968.35,,29.9
+2025-05-10,West,Natural Gas,3323.78,34.45,2.8
+2025-05-13,West,Battery Storage,4645.17,85.98,
+2025-05-03,Northeast,Wind,336.01,87.98,39.3
+2025-02-01,Southwest,Battery Storage,4933.87,54.3,11.7
+2025-06-27,Northeast,Coal,335.82,86.48,16.0
+2025-04-28,Southwest,Coal,3136.75,24.36,29.0
+2025-01-14,Northeast,Coal,4441.08,96.89,23.9
+2025-05-01,Southeast,Wind,706.0,,36.5
+2025-05-15,Midwest,Wind,96.19,40.9,27.7
+2025-02-08,Midwest,Natural Gas,1274.37,62.31,0.8
+2025-01-15,Midwest,Battery Storage,2269.7,119.42,2.9
+2025-02-22,West,Nuclear,2502.35,92.85,20.8
+2025-06-02,Midwest,Natural Gas,853.06,16.32,20.2
+2025-02-08,Northeast,Nuclear,3050.56,39.01,25.2
+2025-04-04,West,Battery Storage,4938.87,19.21,34.0
+2025-01-26,Northeast,Coal,686.08,100.18,31.9
+2025-06-26,Midwest,Natural Gas,1046.49,56.49,-3.2
+2025-01-21,Southwest,Coal,1118.31,80.4,-1.2
+2025-04-23,Southwest,Natural Gas,3055.12,72.4,5.4
+2025-06-06,West,Nuclear,3397.08,49.14,25.9
+2025-06-04,West,Battery Storage,910.12,,32.2
+2025-03-17,Southwest,Nuclear,492.58,58.85,34.6
+2025-04-08,Northeast,Wind,413.81,32.82,18.4
+2025-03-03,West,Wind,4341.62,57.84,19.8
+2025-05-15,Southwest,Nuclear,3729.95,79.25,-0.2
+2025-03-08,Southwest,Wind,2903.76,43.78,19.9
+2025-05-02,West,Nuclear,4685.42,106.99,7.5
+2025-05-17,West,Solar,104.61,93.7,29.1
+2025-02-09,Southwest,Nuclear,3214.84,99.53,35.6
+2025-06-28,Northeast,Natural Gas,4597.74,53.04,27.7
+2025-06-21,Southwest,Coal,271.65,,37.6
+2025-04-11,West,Battery Storage,741.27,18.15,8.9
+2025-06-26,Southwest,Wind,3624.61,71.01,34.1
+2025-05-01,Northeast,Solar,4134.74,84.96,0.5
+2025-02-21,Northeast,Nuclear,1541.82,93.5,17.6
+2025-01-29,Southwest,Coal,2173.52,93.84,29.0
+2025-03-16,Southwest,Coal,3156.15,106.74,39.3
+2025-05-06,Midwest,Nuclear,4880.58,99.16,38.2
+2025-03-27,Southwest,Nuclear,3210.7,56.75,7.3
+2025-04-20,West,Battery Storage,4039.66,72.77,-3.0
+2025-06-09,Southeast,Natural Gas,3159.78,70.93,23.6
+2025-01-25,Midwest,Solar,4342.63,81.82,31.0
+2025-06-05,Southeast,Nuclear,2129.59,110.06,28.3
+2025-05-30,Southeast,Nuclear,865.3,49.67,29.1
+2025-01-29,Southwest,Natural Gas,544.93,20.62,38.1
+2025-02-08,Northeast,Nuclear,3050.56,39.01,25.2
+2025-03-02,Southwest,Nuclear,2386.73,74.31,-2.0
+2025-02-05,Northeast,Solar,4580.51,115.66,-2.4
+2025-06-08,Southeast,Battery Storage,4594.48,44.4,33.6
+2025-01-16,Southeast,Coal,3361.17,105.74,5.4
+2025-06-22,Northeast,Natural Gas,722.16,25.43,4.4
+2025-01-02,Northeast,Coal,2595.46,77.2,-2.9
+2025-01-06,West,Wind,522.28,53.94,25.1
+2025-03-19,Southwest,Nuclear,3167.4,37.71,
+2025-06-10,Southeast,Solar,2370.4,46.63,21.9
+2025-05-04,Midwest,Nuclear,4438.69,,
+2025-06-08,Midwest,Battery Storage,2328.77,105.78,19.6
+2025-02-05,West,Coal,1711.52,32.82,24.1
+2025-05-21,West,Coal,3938.98,27.43,13.4
+2025-02-14,West,Battery Storage,1218.78,94.8,18.9
+2025-06-10,Northeast,Solar,1534.6,93.04,-2.8
+2025-03-16,Midwest,Battery Storage,2117.95,59.24,28.2
+2025-03-12,Southwest,Solar,3310.98,87.69,33.2
+2025-03-04,Midwest,Wind,473.27,36.83,-3.8
+2025-03-24,Midwest,Solar,4816.81,50.9,23.5
+2025-04-16,Midwest,Natural Gas,3037.07,85.16,22.9
+2025-04-02,Midwest,Battery Storage,2986.73,83.28,16.6
+2025-01-09,Southeast,Wind,4814.11,41.44,17.4
+2025-02-24,Midwest,Solar,1317.28,91.24,21.7
+2025-03-01,West,Nuclear,963.09,46.46,
+2025-02-03,Southeast,Natural Gas,2937.68,116.03,11.9
+2025-03-07,Southeast,Solar,739.81,102.67,39.3
+2025-03-11,Midwest,Nuclear,1754.7,51.91,13.6
+2025-02-14,Midwest,Nuclear,358.59,30.51,1.0
+2025-06-29,Southwest,Solar,3218.98,46.34,5.8
+2025-06-21,Southeast,Natural Gas,2931.88,,22.0
+2025-03-07,Midwest,Nuclear,899.81,43.59,-4.2
+2025-05-04,Northeast,Coal,2434.09,33.57,12.4
+2025-02-23,Southwest,Wind,110.41,77.84,20.4
+2025-06-04,West,Solar,1821.1,66.89,32.3
+2025-02-15,Northeast,Coal,580.5,61.98,19.0
+2025-04-03,Southwest,Solar,2491.72,23.56,13.1
+2025-04-22,West,Wind,3673.19,104.37,25.2
+2025-05-13,Southeast,Nuclear,1465.24,100.67,
+2025-05-19,Midwest,Battery Storage,4034.7,43.33,32.1
+2025-02-13,Midwest,Solar,2541.92,87.49,-3.2
+2025-01-13,Midwest,Natural Gas,1181.32,33.37,39.2
+2025-06-13,West,Nuclear,4855.29,42.58,7.2
+2025-03-12,Southeast,Wind,2472.65,38.23,39.4
+2025-01-15,Southeast,Coal,4497.84,78.68,-4.6
+2025-01-18,Southeast,Wind,4683.97,88.08,20.7
+2025-06-30,Southwest,Coal,4031.96,44.27,4.5
+2025-06-03,Northeast,Nuclear,1717.36,,36.3
+2025-04-09,West,Solar,1300.01,52.72,12.1
+2025-03-26,Southwest,Natural Gas,1142.81,23.65,25.6
+2025-04-10,Southwest,Solar,2560.81,,1.7
+2025-01-12,Southeast,Coal,2565.58,88.06,33.6
+2025-04-14,Southeast,Natural Gas,4398.65,57.43,
+2025-05-14,West,Nuclear,3653.34,26.33,25.8
+2025-04-12,Southwest,Battery Storage,4347.3,33.6,26.2
+2025-03-31,Southwest,Coal,1821.12,48.82,39.0
+2025-02-10,Midwest,Natural Gas,3503.33,98.63,15.7
+2025-02-16,Southwest,Solar,1224.27,25.69,
+2025-02-06,Southwest,Solar,2120.3,112.94,34.0
+2025-04-17,Southwest,Coal,2409.64,56.41,
+2025-04-21,Northeast,Nuclear,3027.98,101.01,34.8
+2025-05-12,West,Wind,684.07,50.52,36.8
+2025-03-18,Midwest,Natural Gas,923.81,38.15,
+2025-02-05,Midwest,Coal,2939.1,23.16,38.8
+2025-06-23,Southwest,Battery Storage,693.74,102.73,11.7
+2025-01-04,West,Solar,4807.8,103.68,28.6
+2025-03-30,Northeast,Nuclear,3797.44,115.03,35.9
+2025-01-16,Northeast,Solar,1574.9,71.97,17.9
+2025-05-30,Southwest,Battery Storage,850.02,41.83,37.6
+2025-03-09,West,Battery Storage,2618.64,19.93,2.5
+2025-06-20,Southwest,Wind,4555.17,99.84,4.7
+2025-02-09,Northeast,Natural Gas,1573.5,100.72,38.6
+2025-01-07,Northeast,Solar,1606.06,68.4,35.8
+2025-05-15,Southwest,Battery Storage,4372.95,81.81,29.3
+2025-05-27,Northeast,Natural Gas,4861.43,78.9,10.7
+2025-01-28,West,Wind,2146.18,74.69,20.9
+2025-02-12,Midwest,Nuclear,207.43,72.62,19.0
+2025-05-20,Southwest,Coal,2610.48,61.22,1.6
+2025-05-08,Northeast,Battery Storage,3201.51,79.46,-2.0
+2025-06-07,Northeast,Coal,4338.61,37.63,11.2
+2025-06-11,Southeast,Nuclear,2986.45,108.69,3.3
+2025-04-20,Southeast,Battery Storage,946.69,86.52,3.2
+2025-03-17,Southeast,Solar,3414.25,37.92,37.7
+2025-01-16,Northeast,Solar,1574.9,71.97,17.9
+2025-04-03,Southwest,Nuclear,2121.08,36.38,32.8
+2025-02-10,Midwest,Coal,2759.86,62.35,36.0
+2025-01-11,West,Natural Gas,1879.79,40.43,31.1
+2025-03-31,Southeast,Wind,2694.5,107.67,-1.3
+2025-01-02,Southeast,Natural Gas,3078.67,29.65,8.1
+2025-05-18,West,Coal,3981.28,24.76,21.5
+2025-01-07,Southwest,Battery Storage,4252.12,90.78,5.6
+2025-06-20,Southeast,Solar,383.55,55.68,33.3
+2025-03-14,Midwest,Natural Gas,4153.13,18.89,21.8
+2025-05-07,Northeast,Solar,3089.7,105.25,12.7
+2025-01-23,Southeast,Coal,2074.32,33.2,2.0
+2025-06-12,Northeast,Solar,370.2,115.36,-3.9
+2025-05-21,West,Natural Gas,3712.93,114.78,4.1
+2025-04-29,Midwest,Coal,4373.02,31.99,30.4
+2025-02-18,Southeast,Wind,3850.51,,17.8
+2025-03-16,Northeast,Battery Storage,1786.02,95.55,13.1
+2025-03-22,West,Nuclear,4410.31,106.54,-3.7
+2025-01-31,Southwest,Natural Gas,4444.14,51.85,0.3
+2025-02-19,Southwest,Wind,4950.3,48.85,31.4
+2025-06-25,West,Nuclear,4833.77,73.56,10.6
+2025-04-15,Northeast,Solar,645.03,72.17,-4.7
+2025-05-31,Midwest,Wind,2265.63,,2.5
+2025-04-01,Southeast,Wind,4679.25,114.47,23.1
+2025-04-27,Midwest,Battery Storage,2142.31,,-4.9
+2025-05-05,Midwest,Battery Storage,2432.65,17.02,6.7
+2025-05-15,Midwest,Natural Gas,795.85,50.95,13.6
+2025-03-25,Southwest,Natural Gas,4116.49,54.04,31.8
+2025-01-24,West,Nuclear,2397.16,25.27,17.1
+2025-03-06,Southeast,Wind,2850.59,,
+2025-06-12,Midwest,Coal,2244.73,78.74,23.4
+2025-02-15,Southeast,Nuclear,952.31,74.22,32.8
+2025-06-16,Southeast,Nuclear,3393.33,19.71,15.3
+2025-06-05,Southeast,Nuclear,4040.67,103.59,
+2025-03-08,Southwest,Natural Gas,4505.09,106.76,21.9
+2025-04-12,Southeast,Natural Gas,4707.33,101.82,25.0
+2025-04-05,Midwest,Coal,2137.52,,21.7
+2025-03-04,Northeast,Coal,4724.83,29.81,13.3
+2025-02-07,Southeast,Natural Gas,2990.95,54.99,38.6
+2025-03-02,Northeast,Wind,2645.73,61.28,
+2025-02-19,Southeast,Nuclear,63.42,27.25,16.3
+2025-04-18,Southwest,Coal,4775.57,83.74,12.1
+2025-01-15,Southeast,Natural Gas,4869.64,44.81,8.7
+2025-05-30,Northeast,Coal,2716.57,67.27,-0.3
+2025-01-03,Southwest,Solar,372.01,114.63,38.5
+2025-03-23,Midwest,Nuclear,3103.79,118.02,23.4
+2025-01-25,Midwest,Solar,2719.92,86.82,22.7
+2025-06-21,Northeast,Nuclear,2610.33,54.79,-4.7
+2025-05-11,Southeast,Solar,2675.0,19.4,38.6
+unknown,Midwest,Coal,3949.18,80.56,17.3
+2025-01-23,Midwest,Battery Storage,514.67,,37.1
+2025-02-24,Northeast,Natural Gas,1761.2,,35.9
+2025-05-03,Southwest,Natural Gas,3116.96,,1.8
+2025-04-26,Southwest,Battery Storage,2984.42,86.41,5.4
+2025-06-29,West,Nuclear,2408.59,,-2.3
+2025-05-14,West,Natural Gas,1634.3,94.08,7.1
+2025-03-03,Midwest,Wind,4492.28,70.29,31.0
+2025-04-26,West,Wind,4790.25,33.41,26.1
+2025-03-11,Midwest,Nuclear,61.58,116.61,-4.8
+2025-06-19,Midwest,Natural Gas,4570.77,79.32,34.3
+2025-06-29,Northeast,Natural Gas,202.41,117.01,4.9
+2025-03-06,Southeast,Wind,161.22,43.21,19.4
+2025-02-27,Northeast,Coal,2710.11,111.58,10.6
